@@ -1,0 +1,20 @@
+{
+  "name": "anvl-grid-signals",
+  "version": "1.0.0",
+  "description": "CLI tool that generates trading signals using ANVL's TA + ICT + Fibonacci engines from live GMGN kline data. No API keys required — reads from ANVL's public proxy.",
+  "main": "dist/index.js",
+  "bin": { "anvl-signal": "./bin/anvl-signal.js" },
+  "keywords": ["anvl", "trading", "signal", "technical-analysis", "ict", "fibonacci", "solana", "cli", "grid-bot"],
+  "license": "MIT",
+  "scripts": { "build": "tsc", "dev": "ts-node src/index.ts" },
+  "dependencies": {
+    "chalk":     "^5.3.0",
+    "commander": "^12.0.0",
+    "ora":       "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "ts-node":     "^10.9.2",
+    "typescript":  "^5.4.2"
+  }
+}
